@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-04",
- "compute_seconds": 297.2,
+ "asof": "2026-12-11",
+ "compute_seconds": 273.1,
  "excluded": 1,
  "file_bytes": {
   "count": 66,
-  "max": 37760,
-  "mean": 33351,
-  "total": 2201184
+  "max": 38120,
+  "mean": 33417,
+  "total": 2205564
  },
- "generated_at": "2026-12-05T10:51:04Z",
- "stale": 1,
+ "generated_at": "2026-12-12T17:00:44Z",
+ "stale": 0,
  "universe": {
   "covered": 50,
   "indices": 16,
